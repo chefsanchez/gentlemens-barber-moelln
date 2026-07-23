@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gentlemens-barber-moelln.de/sitemap.xml
